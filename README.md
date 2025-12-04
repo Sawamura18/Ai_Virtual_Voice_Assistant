@@ -60,7 +60,7 @@ Developed an AI-driven virtual voice assistant capable of understanding and resp
   - Other Python libraries as listed in requirements.txt
 * Steps
 1. Clone the Repository
-git clone [https://github.com/rahulkumar75/Ai_Virtual_Voice_Assistant.git]
+git clone [https://github.com/Sawamura18/Ai_Virtual_Voice_Assistant.git]
   - cd ai-virtual-assistant
     
 2. Install Dependencies
